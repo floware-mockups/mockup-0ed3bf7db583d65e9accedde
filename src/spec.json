@@ -1,0 +1,359 @@
+{
+  "title": "Gestione delle richieste clienti",
+  "description": "Segui le richieste di personalizzazione, assegna un responsabile e tieni sotto controllo scadenze e rilasci.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste",
+      "description": "Elenco delle richieste con responsabile, priorità e data promessa.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "In ritardo",
+          "value": "2"
+        },
+        {
+          "label": "Rilasci del mese",
+          "value": "3"
+        },
+        {
+          "label": "Richieste chiuse",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Richiesta",
+        "Cliente",
+        "Tipo",
+        "Priorità",
+        "Responsabile",
+        "Data promessa",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Esportazione presenze per sede",
+          "Cooperativa Lumo",
+          "Personalizzazione",
+          "Alta",
+          "Neri",
+          "18/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "Errore nel riepilogo turni",
+          "Consorzio Vela",
+          "Errore",
+          "Alta",
+          "Riva",
+          "12/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "Nuovo campo per note interne",
+          "Cooperativa Nubi",
+          "Nuova funzione",
+          "Media",
+          "Sole",
+          "20/06/2026",
+          "Da valutare"
+        ],
+        [
+          "Stampa scheda socio",
+          "Cooperativa Mirto",
+          "Personalizzazione",
+          "Media",
+          "Neri",
+          "24/06/2026",
+          "Da valutare"
+        ],
+        [
+          "Filtro per anno contabile",
+          "Consorzio Prisma",
+          "Nuova funzione",
+          "Bassa",
+          "Riva",
+          "27/06/2026",
+          "In attesa"
+        ],
+        [
+          "Accesso lento al riepilogo",
+          "Cooperativa Quarzo",
+          "Errore",
+          "Alta",
+          "Sole",
+          "10/06/2026",
+          "In ritardo"
+        ],
+        [
+          "Colonna aggiuntiva nel registro",
+          "Cooperativa Loto",
+          "Personalizzazione",
+          "Media",
+          "Neri",
+          "15/06/2026",
+          "In ritardo"
+        ],
+        [
+          "Avviso per turni scoperti",
+          "Consorzio Cedro",
+          "Nuova funzione",
+          "Bassa",
+          "Riva",
+          "30/06/2026",
+          "In attesa"
+        ],
+        [
+          "Esportazione elenco soci",
+          "Cooperativa Vela",
+          "Personalizzazione",
+          "Media",
+          "Sole",
+          "08/06/2026",
+          "Rilasciata"
+        ],
+        [
+          "Correzione stampa presenze",
+          "Cooperativa Nubi",
+          "Errore",
+          "Alta",
+          "Neri",
+          "05/06/2026",
+          "Chiusa"
+        ]
+      ],
+      "form": [
+        "Richiesta",
+        "Cliente",
+        "Tipo",
+        "Priorità",
+        "Responsabile",
+        "Data promessa",
+        "Stato"
+      ]
+    },
+    {
+      "id": "bacheca-stati",
+      "title": "Bacheca per stato",
+      "description": "Controlla a colpo d’occhio cosa è da valutare, in lavorazione o in attesa.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "2"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Rilasciate o chiuse",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Richiesta",
+        "Cliente",
+        "Responsabile",
+        "Data promessa",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Nuovo campo per note interne",
+          "Cooperativa Nubi",
+          "Sole",
+          "20/06/2026",
+          "Da valutare"
+        ],
+        [
+          "Stampa scheda socio",
+          "Cooperativa Mirto",
+          "Neri",
+          "24/06/2026",
+          "Da valutare"
+        ],
+        [
+          "Esportazione presenze per sede",
+          "Cooperativa Lumo",
+          "Neri",
+          "18/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "Errore nel riepilogo turni",
+          "Consorzio Vela",
+          "Riva",
+          "12/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "Filtro per anno contabile",
+          "Consorzio Prisma",
+          "Riva",
+          "27/06/2026",
+          "In attesa"
+        ],
+        [
+          "Avviso per turni scoperti",
+          "Consorzio Cedro",
+          "Riva",
+          "30/06/2026",
+          "In attesa"
+        ],
+        [
+          "Accesso lento al riepilogo",
+          "Cooperativa Quarzo",
+          "Sole",
+          "10/06/2026",
+          "In ritardo"
+        ],
+        [
+          "Colonna aggiuntiva nel registro",
+          "Cooperativa Loto",
+          "Neri",
+          "15/06/2026",
+          "In ritardo"
+        ],
+        [
+          "Esportazione elenco soci",
+          "Cooperativa Vela",
+          "Sole",
+          "08/06/2026",
+          "Rilasciata"
+        ],
+        [
+          "Correzione stampa presenze",
+          "Cooperativa Nubi",
+          "Neri",
+          "05/06/2026",
+          "Chiusa"
+        ]
+      ],
+      "form": [
+        "Richiesta",
+        "Cliente",
+        "Responsabile",
+        "Data promessa",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze-rilasci",
+      "title": "Scadenze e rilasci",
+      "description": "Tieni vicine le date promesse e individua le richieste da aggiornare al cliente.",
+      "metrics": [
+        {
+          "label": "Scadenze nei prossimi 7 giorni",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze superate",
+          "value": "2"
+        },
+        {
+          "label": "Rilasci del mese",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data promessa",
+        "Richiesta",
+        "Cliente",
+        "Responsabile",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "05/06/2026",
+          "Correzione stampa presenze",
+          "Cooperativa Nubi",
+          "Neri",
+          "Chiusa"
+        ],
+        [
+          "08/06/2026",
+          "Esportazione elenco soci",
+          "Cooperativa Vela",
+          "Sole",
+          "Rilasciata"
+        ],
+        [
+          "10/06/2026",
+          "Accesso lento al riepilogo",
+          "Cooperativa Quarzo",
+          "Sole",
+          "In ritardo"
+        ],
+        [
+          "12/06/2026",
+          "Errore nel riepilogo turni",
+          "Consorzio Vela",
+          "Riva",
+          "In lavorazione"
+        ],
+        [
+          "15/06/2026",
+          "Colonna aggiuntiva nel registro",
+          "Cooperativa Loto",
+          "Neri",
+          "In ritardo"
+        ],
+        [
+          "18/06/2026",
+          "Esportazione presenze per sede",
+          "Cooperativa Lumo",
+          "Neri",
+          "In lavorazione"
+        ],
+        [
+          "20/06/2026",
+          "Nuovo campo per note interne",
+          "Cooperativa Nubi",
+          "Sole",
+          "Da valutare"
+        ],
+        [
+          "24/06/2026",
+          "Stampa scheda socio",
+          "Cooperativa Mirto",
+          "Neri",
+          "Da valutare"
+        ],
+        [
+          "27/06/2026",
+          "Filtro per anno contabile",
+          "Consorzio Prisma",
+          "Riva",
+          "In attesa"
+        ],
+        [
+          "30/06/2026",
+          "Avviso per turni scoperti",
+          "Consorzio Cedro",
+          "Riva",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data promessa",
+        "Richiesta",
+        "Cliente",
+        "Responsabile",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca",
+  "theme": {
+    "palette": "petrolio",
+    "fonts": "alta-leggibilita"
+  }
+}
