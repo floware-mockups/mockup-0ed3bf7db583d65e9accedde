@@ -32,7 +32,8 @@
         "Priorità",
         "Responsabile",
         "Data promessa",
-        "Stato"
+        "Stato",
+        "Notifica al cliente"
       ],
       "rows": [
         [
@@ -42,7 +43,8 @@
           "Alta",
           "Neri",
           "18/06/2026",
-          "In lavorazione"
+          "In lavorazione",
+          "Da inviare"
         ],
         [
           "Errore nel riepilogo turni",
@@ -51,7 +53,8 @@
           "Alta",
           "Riva",
           "12/06/2026",
-          "In lavorazione"
+          "In lavorazione",
+          "Inviata"
         ],
         [
           "Nuovo campo per note interne",
@@ -60,7 +63,8 @@
           "Media",
           "Sole",
           "20/06/2026",
-          "Da valutare"
+          "Da valutare",
+          "Da inviare"
         ],
         [
           "Stampa scheda socio",
@@ -69,7 +73,8 @@
           "Media",
           "Neri",
           "24/06/2026",
-          "Da valutare"
+          "Da valutare",
+          "Inviata"
         ],
         [
           "Filtro per anno contabile",
@@ -78,7 +83,8 @@
           "Bassa",
           "Riva",
           "27/06/2026",
-          "In attesa"
+          "In attesa",
+          "Da inviare"
         ],
         [
           "Accesso lento al riepilogo",
@@ -87,7 +93,8 @@
           "Alta",
           "Sole",
           "10/06/2026",
-          "In ritardo"
+          "In ritardo",
+          "Da inviare"
         ],
         [
           "Colonna aggiuntiva nel registro",
@@ -96,7 +103,8 @@
           "Media",
           "Neri",
           "15/06/2026",
-          "In ritardo"
+          "In ritardo",
+          "Inviata"
         ],
         [
           "Avviso per turni scoperti",
@@ -105,7 +113,8 @@
           "Bassa",
           "Riva",
           "30/06/2026",
-          "In attesa"
+          "In attesa",
+          "Da inviare"
         ],
         [
           "Esportazione elenco soci",
@@ -114,7 +123,8 @@
           "Media",
           "Sole",
           "08/06/2026",
-          "Rilasciata"
+          "Rilasciata",
+          "Inviata"
         ],
         [
           "Correzione stampa presenze",
@@ -123,7 +133,8 @@
           "Alta",
           "Neri",
           "05/06/2026",
-          "Chiusa"
+          "Chiusa",
+          "Inviata"
         ]
       ],
       "form": [
@@ -134,7 +145,17 @@
         "Responsabile",
         "Data promessa",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 4,
+            "kind": "values"
+          }
+        ]
+      },
+      "statusColumn": 6
     },
     {
       "id": "bacheca-stati",
@@ -355,5 +376,17 @@
   "theme": {
     "palette": "petrolio",
     "fonts": "alta-leggibilita"
-  }
+  },
+  "custom": [
+    {
+      "name": "ConfermaNotificaCliente",
+      "title": "Conferma stato e notifica",
+      "description": "Mostra il cliente e il testo della notifica prima di confermare il nuovo stato.",
+      "role": "confirm",
+      "pageId": "richieste",
+      "events": [
+        "status"
+      ]
+    }
+  ]
 }
